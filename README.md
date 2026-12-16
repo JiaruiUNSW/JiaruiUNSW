@@ -4,7 +4,7 @@ I’m a Chemistry and Computer Science undergraduate at UNSW Sydney and a resear
 
 [![LinkedIn](https://github-profile-availability.sk6rcjffvj.workers.dev/icons/linkedin.svg)](https://www.linkedin.com/in/jiaruiw/) &nbsp; [![Blog](https://github-profile-availability.sk6rcjffvj.workers.dev/icons/blog.svg)](https://blogs.jiarui.academy/) &nbsp; [![UNSW email](https://github-profile-availability.sk6rcjffvj.workers.dev/icons/mail.svg)](mailto:jiarui.wang4@unsw.edu.au)
 
-![Sydney date, season and year progress](https://github-profile-availability.sk6rcjffvj.workers.dev/today.svg)
+![Seasonal greeting and holiday countdown in Sydney](https://github-profile-availability.sk6rcjffvj.workers.dev/holiday.svg)
 
 [![Current public schedule status in Sydney](https://github-profile-availability.sk6rcjffvj.workers.dev/availability.svg)](https://blogs.jiarui.academy/schedule-calendar?timeZone=Australia%2FSydney)
 
