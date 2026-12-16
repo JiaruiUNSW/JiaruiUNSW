@@ -14,7 +14,9 @@ I’m a Chemistry and Computer Science undergraduate at UNSW Sydney and a resear
 - **Research software.** I build Python tools for fragment-based quantum chemistry, run benchmarks on HPC clusters, and turn raw outputs into reproducible analyses.
 - **Student systems.** I help test and improve the UNSW College Peer Mentor Portal, including the workflows mentors use to submit reports.
 
-**Research preprint:** [Basis-Set Limit Wavefunction Energies of Massive Water Clusters](https://doi.org/10.26434/chemrxiv.15009940/v1)
+### Publications
+
+1. Jiang, Y.; **Wang, J.**; Barca, G. M. J.; Ho, J. Basis-Set Limit Wavefunction Energies of Massive Water Clusters: Resolution of a Challenge for Many-Body Expansion. *ChemRxiv* **2026** (preprint). DOI: [10.26434/chemrxiv.15009940/v1](https://doi.org/10.26434/chemrxiv.15009940/v1).
 
 ### Public schedule
 
