@@ -1,16 +1,19 @@
-## Hi there 👋
+## Hi there 👋 I’m Jiarui Wang
 
-<!--
-**JiaruiUNSW/JiaruiUNSW** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a Chemistry and Computer Science undergraduate at UNSW Sydney and a research assistant in the School of Chemistry. I build software to make quantum chemistry calculations faster and easier to reproduce.
 
-Here are some ideas to get you started:
+[LinkedIn](https://www.linkedin.com/in/jiaruiw/) · [Blog](https://blogs.jiarui.academy/) · [UNSW email](mailto:jiarui.wang4@unsw.edu.au)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![Current public schedule status in Sydney](https://github-profile-availability.sk6rcjffvj.workers.dev/availability.svg)](https://blogs.jiarui.academy/schedule-calendar?timeZone=Australia%2FSydney)
+
+### What I’m working on
+
+- **Many-body expansions for water clusters.** I study how well calculations on smaller molecular fragments reproduce the forces, vibrational frequencies, and dynamics of the full cluster.
+- **Research software.** I build Python tools for fragment-based quantum chemistry, run benchmarks on HPC clusters, and turn raw outputs into reproducible analyses.
+- **Student systems.** I help test and improve the UNSW College Peer Mentor Portal, including the workflows mentors use to submit reports.
+
+**Research preprint:** [Basis-Set Limit Wavefunction Energies of Massive Water Clusters](https://doi.org/10.26434/chemrxiv.15009940/v1)
+
+### GitHub activity
+
+[![GitHub contribution heatmap for the past year](https://github-profile-availability.sk6rcjffvj.workers.dev/contributions.svg)](https://github.com/JiaruiUNSW#contribution-activity)
