@@ -1,4 +1,4 @@
-## Hi there 👋 I’m Jiarui Wang
+## Hi there 👋 I’m Jiarui
 
 I’m a Chemistry and Computer Science undergraduate at UNSW Sydney and a research assistant in the School of Chemistry. I build software to make quantum chemistry calculations faster and easier to reproduce.
 
