@@ -2,11 +2,9 @@
 
 I’m a Chemistry and Computer Science undergraduate at UNSW Sydney and a research assistant in the School of Chemistry. I build software to make quantum chemistry calculations faster and easier to reproduce.
 
-[![LinkedIn](https://github-profile-availability.sk6rcjffvj.workers.dev/icons/linkedin.svg)](https://www.linkedin.com/in/jiaruiw/) &nbsp; [![Blog](https://github-profile-availability.sk6rcjffvj.workers.dev/icons/blog.svg)](https://blogs.jiarui.academy/) &nbsp; [![UNSW email](https://github-profile-availability.sk6rcjffvj.workers.dev/icons/mail.svg)](mailto:jiarui.wang4@unsw.edu.au)
+[![LinkedIn](https://github-profile-availability.sk6rcjffvj.workers.dev/icons/linkedin.svg)](https://www.linkedin.com/in/jiaruiw/) &nbsp; [![Blog](https://github-profile-availability.sk6rcjffvj.workers.dev/icons/blog.svg)](https://blogs.jiarui.academy/) &nbsp; [![UNSW email](https://github-profile-availability.sk6rcjffvj.workers.dev/icons/mail.svg)](mailto:jiarui.wang4@unsw.edu.au) &nbsp; [![Current public schedule status in Sydney](https://github-profile-availability.sk6rcjffvj.workers.dev/availability.svg)](https://blogs.jiarui.academy/schedule-calendar?timeZone=Australia%2FSydney)
 
-![Seasonal greeting and holiday countdown in Sydney](https://github-profile-availability.sk6rcjffvj.workers.dev/holiday.svg)
-
-[![Current public schedule status in Sydney](https://github-profile-availability.sk6rcjffvj.workers.dev/availability.svg)](https://blogs.jiarui.academy/schedule-calendar?timeZone=Australia%2FSydney)
+![Seasonal greeting and holiday countdown in Sydney](https://github-profile-availability.sk6rcjffvj.workers.dev/holiday.svg?v=2)
 
 ### What I’m working on
 
@@ -20,7 +18,7 @@ I’m a Chemistry and Computer Science undergraduate at UNSW Sydney and a resear
 
 ### Public schedule
 
-[![Four-week heatmap of daily public-calendar hours in Sydney](https://github-profile-availability.sk6rcjffvj.workers.dev/schedule-heatmap.svg)](https://blogs.jiarui.academy/schedule-calendar?timeZone=Australia%2FSydney)
+[![Four-week heatmap of daily public-calendar hours in Sydney](https://github-profile-availability.sk6rcjffvj.workers.dev/schedule-heatmap.svg?v=2)](https://blogs.jiarui.academy/schedule-calendar?timeZone=Australia%2FSydney)
 
 ### GitHub activity
 
