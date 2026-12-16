@@ -2,7 +2,9 @@
 
 I’m a Chemistry and Computer Science undergraduate at UNSW Sydney and a research assistant in the School of Chemistry. I build software to make quantum chemistry calculations faster and easier to reproduce.
 
-[LinkedIn](https://www.linkedin.com/in/jiaruiw/) · [Blog](https://blogs.jiarui.academy/) · [UNSW email](mailto:jiarui.wang4@unsw.edu.au)
+[![LinkedIn](https://github-profile-availability.sk6rcjffvj.workers.dev/icons/linkedin.svg)](https://www.linkedin.com/in/jiaruiw/) &nbsp; [![Blog](https://github-profile-availability.sk6rcjffvj.workers.dev/icons/blog.svg)](https://blogs.jiarui.academy/) &nbsp; [![UNSW email](https://github-profile-availability.sk6rcjffvj.workers.dev/icons/mail.svg)](mailto:jiarui.wang4@unsw.edu.au)
+
+![Sydney date, season and year progress](https://github-profile-availability.sk6rcjffvj.workers.dev/today.svg)
 
 [![Current public schedule status in Sydney](https://github-profile-availability.sk6rcjffvj.workers.dev/availability.svg)](https://blogs.jiarui.academy/schedule-calendar?timeZone=Australia%2FSydney)
 
@@ -13,6 +15,10 @@ I’m a Chemistry and Computer Science undergraduate at UNSW Sydney and a resear
 - **Student systems.** I help test and improve the UNSW College Peer Mentor Portal, including the workflows mentors use to submit reports.
 
 **Research preprint:** [Basis-Set Limit Wavefunction Energies of Massive Water Clusters](https://doi.org/10.26434/chemrxiv.15009940/v1)
+
+### Public schedule
+
+[![Four-week heatmap of daily public-calendar hours in Sydney](https://github-profile-availability.sk6rcjffvj.workers.dev/schedule-heatmap.svg)](https://blogs.jiarui.academy/schedule-calendar?timeZone=Australia%2FSydney)
 
 ### GitHub activity
 
