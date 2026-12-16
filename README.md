@@ -18,7 +18,7 @@ I’m a Chemistry and Computer Science undergraduate at UNSW Sydney and a resear
 
 ### Public schedule
 
-[![Four-week heatmap of daily public-calendar hours in Sydney](https://github-profile-availability.sk6rcjffvj.workers.dev/schedule-heatmap.svg?v=2)](https://blogs.jiarui.academy/schedule-calendar?timeZone=Australia%2FSydney)
+[![Public schedule busyness heatmap for the past year in Sydney](https://github-profile-availability.sk6rcjffvj.workers.dev/schedule-heatmap.svg?v=3)](https://blogs.jiarui.academy/schedule-calendar?timeZone=Australia%2FSydney)
 
 ### GitHub activity
 
